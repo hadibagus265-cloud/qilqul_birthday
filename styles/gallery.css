@@ -1,0 +1,7 @@
+.polaroid-gallery{display:flex;align-items:center;justify-content:center;gap:22px;width:min(100%,900px);margin:35px auto 5px;flex-wrap:wrap}
+.polaroid{width:min(27%,220px);min-width:155px;background:#fff;padding:10px 10px 17px;box-shadow:0 12px 28px #9f667c25;transition:transform .35s,box-shadow .35s;margin:0}
+.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#f8dce6}
+.polaroid figcaption{font-family:"Cormorant Garamond",serif;color:#92677a;font-size:1.15rem;padding-top:12px}
+.tilt-left{transform:rotate(-7deg) translateY(12px)}.tilt-right{transform:rotate(6deg) translateY(-8px)}.tilt-left-small{transform:rotate(-3deg) translateY(15px)}
+.polaroid:hover{transform:rotate(0) translateY(-12px) scale(1.06);box-shadow:0 20px 35px #9f667c3b;z-index:2}
+@media(max-width:600px){.polaroid-gallery{gap:12px}.polaroid{min-width: min(42%,155px);width:42%}.polaroid:last-child{margin-top:12px}}

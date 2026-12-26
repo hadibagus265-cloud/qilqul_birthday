@@ -1,0 +1,33 @@
+ :root {
+  --pink-50:#fff8fa; --pink-100:#fce8ef; --pink-200:#f7d2df; --pink-300:#edb2c6;
+  --rose:#b96f89; --rose-dark:#895066; --ink:#684b57; --cream:#fffdfb;
+  --shadow:0 20px 60px rgba(157,91,117,.13);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 15% 15%,#fff 0,transparent 32%),linear-gradient(135deg,#fff8fa,#fce8ef 55%,#fff5f8);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid #bd7891;outline-offset:4px}
+#app{position:relative;min-height:100vh}
+.screen{display:none;min-height:100vh;width:100%;padding:60px 22px;align-items:center;justify-content:center;flex-direction:column;text-align:center;position:relative;overflow:hidden}
+.screen.active{display:flex;animation:screenIn .75s ease both}
+@keyframes screenIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.eyebrow{font-size:.7rem;letter-spacing:.24em;font-weight:600;color:var(--rose);margin:0 0 14px}
+h1,.section-heading{font-family:"Playfair Display",serif;font-weight:600}
+.section-heading{font-size:clamp(2rem,5vw,3.1rem);margin:0 0 10px;color:#81546a}
+.muted{color:#9b7b88;font-size:.95rem;line-height:1.7;margin:0 0 25px}
+.hint,.small-note{font-size:.78rem;color:#b18b9a}
+.primary-btn,.secondary-btn{border:0;border-radius:999px;padding:14px 25px;transition:.25s ease;font-weight:600}
+.primary-btn{background:linear-gradient(135deg,#d78fa9,#b96f89);color:white;box-shadow:0 9px 22px #c77f9b44}
+.primary-btn:hover{transform:translateY(-3px);box-shadow:0 13px 25px #c77f9b66}
+.secondary-btn{background:#fff;color:var(--rose-dark);border:1px solid #f0cbd8}
+.secondary-btn:hover{background:#fff1f5;transform:translateY(-2px)}
+.next-btn{margin-top:28px}
+.next-btn span{margin-left:10px}
+.text-btn{display:block;background:none;border:0;color:#a77b8d;margin:15px auto 0;padding:10px}
+.button-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.ambient-hearts{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.ambient-heart{position:absolute;bottom:-30px;color:#e6a7bc;opacity:.4;animation:floatUp linear forwards}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+#app{z-index:1}
+@media(max-width:600px){.screen{padding:45px 17px}.muted{font-size:.88rem}.primary-btn,.secondary-btn{padding:13px 20px}}

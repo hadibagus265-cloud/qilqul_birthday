@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fce8ef">
+  <title>A Little Surprise For You ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/pin.css">
+  <link rel="stylesheet" href="styles/envelope.css">
+  <link rel="stylesheet" href="styles/letter.css">
+  <link rel="stylesheet" href="styles/bouquet.css">
+  <link rel="stylesheet" href="styles/gallery.css">
+  <link rel="stylesheet" href="styles/wishes.css">
+</head>
+<body>
+  <div class="ambient-hearts" aria-hidden="true"></div>
+  <main id="app">
+    <section id="pin-screen" class="screen active">
+      <div class="pin-card">
+        <div class="tiny-heart">♡</div>
+        <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+        <h1>Something special<br>is waiting...</h1>
+        <p class="muted">Masukkan 6 digit PIN untuk membuka kejutanmu.</p>
+        <div class="pin-dots" id="pin-dots" aria-label="PIN terisi 0 dari 6">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p id="pin-message" class="pin-message" aria-live="polite">Only you know the secret ♡</p>
+        <div class="keypad" id="keypad">
+          <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+          <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+          <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+          <button class="key-special" data-key="clear">⌫</button><button data-key="0">0</button><button class="key-special" data-key="enter">♡</button>
+        </div>
+        <p class="small-note">made with love, just for you</p>
+      </div>
+    </section>
+
+    <section id="envelope-screen" class="screen">
+      <p class="eyebrow">YOU HAVE A LETTER</p>
+      <h1 class="section-heading">A little letter for you</h1>
+      <p class="muted">Ada sesuatu yang ingin aku sampaikan...</p>
+      <button id="open-envelope" class="envelope-button" aria-label="Buka amplop">
+        <span class="envelope">
+          <span class="envelope-flap"></span><span class="envelope-heart">♡</span>
+          <span class="envelope-paper">For you</span>
+        </span>
+      </button>
+      <p class="hint">sentuh amplopnya untuk membuka ♡</p>
+    </section>
+
+    <section id="letter-screen" class="screen">
+      <p class="eyebrow">A LETTER FROM MY HEART</p>
+      <article class="letter-paper">
+        <div class="letter-decoration">✿</div>
+        <p class="letter-date">A special day, just for you</p>
+        <h1>Happy Birthday!</h1>
+        <div class="letter-copy">
+          <p>Untuk gembul lengar ku,</p>
+          <p>Selamat ulang tahun yaa qilqul! Semoga hari special kamu yang bahagia ini, semoga setiap langkah mu selalu membawa kamu ke jalan yang selalu menjadi mimpi kamu, semoga setiap tawa mu, senyum mu, ataupun tingkah laku kamu menjadi alasan kalau kamu dipenuhi kebahagiaan di setiap harinya.</p>
+          <p>Di usia kamu yang udah 17 ini, semoga semua hal yang sedang kamu perjuangkan perlahan menemukan jalannya. Semoga kamu selalu dikelilingi orang-orang yang menyayangimu, diberi kesehatan, dan punya banyak alasan untuk tersenyum.</p>
+          <p>Jangan lupa untuk tetap menjadi dirimu sendiri. Kamu pantas mendapatkan banyak hal baik, hari ini dan seterusnya.</p>
+          <p class="letter-sign">With lots of love,<br><span>Someone you call gembuy (padahal gendutan kamu, PPRRENKKK.)♡</span></p>
+        </div>
+      </article>
+      <button class="primary-btn next-btn" data-next="bouquet-screen">Next chapter <span>→</span></button>
+    </section>
+
+    <section id="bouquet-screen" class="screen">
+      <p class="eyebrow">A LITTLE GIFT FOR YOU</p>
+      <h1 class="section-heading">Flowers just for you</h1>
+      <p class="muted">Karena kamu pantas mendapatkan sesuatu yang indah.</p>
+      <div class="bouquet-stage" id="bouquet-stage">
+        <div class="bouquet-glow"></div>
+        <div class="flower flower-one"><i></i><b></b></div>
+        <div class="flower flower-two"><i></i><b></b></div>
+        <div class="flower flower-three"><i></i><b></b></div>
+        <div class="flower flower-four"><i></i><b></b></div>
+        <div class="flower flower-five"><i></i><b></b></div>
+        <div class="stems"></div>
+        <div class="wrap-paper"></div>
+        <div class="bouquet-ribbon">♡</div>
+        <div class="petals" id="petals"></div>
+      </div>
+      <p id="bloom-caption" class="bloom-caption">A bouquet is waiting to bloom...</p>
+      <div class="button-row">
+        <button id="bloom-button" class="primary-btn">Make it bloom ✿</button>
+      </div>
+      <button class="primary-btn next-btn" data-next="gallery-screen">Next chapter <span>→</span></button>
+    </section>
+
+    <section id="gallery-screen" class="screen">
+      <p class="eyebrow">OUR LITTLE MEMORIES</p>
+      <h1 class="section-heading">Little moments, big memories</h1>
+      <p class="muted">Beberapa potongan foto kamu yang aku suka.</p>
+      <div class="polaroid-gallery">
+        <figure class="polaroid tilt-left">
+          <img src="assets/images/pict1.jpeg" alt="Kenangan pertama" onerror="this.src='https://placehold.co/500x600/f8dce6/9d6277?text=Your+Photo+1'">
+          <figcaption>gembul comel</figcaption>
+        </figure>
+        <figure class="polaroid tilt-right">
+          <img src="assets/images/pict2.jpeg" alt="Kenangan kedua" onerror="this.src='https://placehold.co/500x600/f8dce6/9d6277?text=Your+Photo+2'">
+          <figcaption>gembul bocil kematian</figcaption>
+        </figure>
+        <figure class="polaroid tilt-left-small">
+          <img src="assets/images/pict3.jpeg" alt="Kenangan ketiga" onerror="this.src='https://placehold.co/500x600/f8dce6/9d6277?text=Your+Photo+3'">
+          <figcaption>gembul</figcaption>
+        </figure>
+      </div>
+      <button class="primary-btn next-btn" data-next="wishes-screen">One last thing <span>→</span></button>
+    </section>
+
+    <section id="wishes-screen" class="screen">
+      <div class="wish-stars" aria-hidden="true">✦　·　✧　·　✦</div>
+      <p class="eyebrow">YOUR DAY, YOUR WISH</p>
+      <h1 class="wish-title">Make a Wish<span>♡</span></h1>
+      <div class="cake" aria-label="Kue ulang tahun dekoratif">
+        <div class="flame"></div><div class="candle"></div>
+        <div class="cake-top"></div><div class="cake-body"><i></i><i></i><i></i></div>
+        <div class="cake-plate"></div>
+      </div>
+      <p class="wish-message">Semoga semua doa baik menemukan jalannya kepadamu. Keep shining, keep smiling, and never stop believing in beautiful things.</p>
+      <p class="final-line">Happy Birthday, beautiful soul. ♡</p>
+      <button id="confetti-button" class="primary-btn">Celebrate again </button>
+      <button id="replay-button" class="text-btn">↺ Start from the beginning</button>
+      <div id="confetti-layer" aria-hidden="true"></div>
+    </section>
+  </main>
+ <audio id="birthday-audio" loop>
+  <source src="assets/music/birthday_song.mpeg" type="audio/mpeg">
+</audio>
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>

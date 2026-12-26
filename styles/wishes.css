@@ -1,0 +1,17 @@
+.wish-title{font-size:clamp(3rem,10vw,5.5rem);color:#a86480;margin:0 0 10px}
+.wish-title span{font-family:serif;color:#d78fa9;font-size:.7em;margin-left:8px}
+.wish-stars{color:#d69ab0;letter-spacing:.5em;margin-bottom:20px}
+.cake{position:relative;width:180px;height:160px;margin:22px auto 15px}
+.cake-plate{position:absolute;bottom:5px;left:5px;width:170px;height:15px;border-radius:50%;background:#e8b6c8}
+.cake-body{position:absolute;bottom:18px;left:25px;width:130px;height:78px;border-radius:12px 12px 18px 18px;background:linear-gradient(90deg,#f3c4d3,#fff0f3,#eeb5c8);box-shadow:inset 0 -10px #e6a7bc}
+.cake-body:before{content:"";position:absolute;top:0;left:0;width:100%;height:20px;background:#fff7f8;border-radius:50%}
+.cake-body i{position:relative;display:inline-block;width:9px;height:13px;border-radius:50%;background:#d78fa9;margin:34px 7px 0 13px}
+.cake-top{position:absolute;bottom:86px;left:25px;width:130px;height:24px;background:#fff8fa;border-radius:50%;z-index:2}
+.candle{position:absolute;z-index:3;bottom:107px;left:87px;width:7px;height:34px;background:repeating-linear-gradient(45deg,#fff 0 5px,#e9a9bf 5px 9px)}
+.flame{position:absolute;z-index:4;left:84px;bottom:140px;width:13px;height:20px;border-radius:50% 50% 45% 45%;background:#ffd47d;box-shadow:0 0 22px 8px #ffd47d88;animation:flicker .7s infinite alternate}
+@keyframes flicker{to{transform:scale(.85) rotate(5deg);opacity:.8}}
+.wish-message{max-width:560px;line-height:1.8;color:#8d6878;margin:10px auto 18px}
+.final-line{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.6rem;color:#a86480}
+#confetti-layer{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:20}
+.confetti-piece{position:absolute;top:-20px;width:9px;height:14px;border-radius:2px;animation:confettiFall 3.2s linear forwards}
+@keyframes confettiFall{to{transform:translateY(110vh) rotate(720deg);opacity:.2}}

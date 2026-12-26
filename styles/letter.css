@@ -1,0 +1,9 @@
+.letter-paper{position:relative;width:min(100%,690px);padding:clamp(25px,5vw,48px);background:linear-gradient(135deg,#fffefa,#fff9f7);border:1px solid #f4e7e4;box-shadow:var(--shadow);text-align:left;border-radius:4px 4px 15px 4px}
+.letter-paper:before{content:"";position:absolute;inset:10px;border:1px solid #f2dce3;pointer-events:none}
+.letter-decoration{position:absolute;right:35px;top:18px;color:#d99bb0;font-size:2rem}
+.letter-date{text-align:center;color:#b78b9b;font-size:.75rem;letter-spacing:.12em;margin:0 0 10px}
+.letter-paper h1{text-align:center;color:#a86680;font-size:clamp(2rem,6vw,3rem);margin:0 0 22px}
+.letter-copy{font-family:"Cormorant Garamond",serif;font-size:clamp(1.15rem,2.8vw,1.4rem);line-height:1.55;color:#705460}
+.letter-copy p{margin:0 0 14px}
+.letter-sign{text-align:right;margin-top:25px!important;font-style:italic}
+.letter-sign span{color:#b66f89;font-size:1.2em}
